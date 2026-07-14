@@ -1,19 +1,10 @@
 # Core modules (mandatory)
-<<<<<<< HEAD
-jupyterlite-core==0.7.1
-jupyterlab~=4.5.1
-notebook~=7.5.1
-
-# Python kernel (optional)
-jupyterlite-pyodide-kernel==0.7.0
-=======
 jupyterlite-core==0.8.0
 jupyterlab~=4.6.0
 notebook~=7.6.0
 
 # Python kernel (optional)
 jupyterlite-pyodide-kernel==0.8.0
->>>>>>> upstream/main
 
 # JavaScript kernel (optional)
 jupyterlite-javascript-kernel==0.3.0
@@ -23,11 +14,7 @@ jupyterlab-language-pack-fr-FR
 jupyterlab-language-pack-zh-CN
 
 # P5 kernel (optional)
-<<<<<<< HEAD
-jupyterlite-p5-kernel==0.1.0
-=======
 jupyterlite-p5-kernel==0.3.0
->>>>>>> upstream/main
 
 # JupyterLab: Fasta file renderer (optional)
 jupyterlab-fasta>=3.3.0,<4
